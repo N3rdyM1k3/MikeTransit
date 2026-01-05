@@ -34,3 +34,6 @@ _ReSharper*/
 # Rider
 .idea/
 *.sln.iml
+
+# Local development settings
+Api/appsettings.Development.json
