@@ -37,3 +37,6 @@ _ReSharper*/
 
 # Local development settings
 Api/appsettings.Development.json
+
+# Local launch settings
+Api/Properties/launchSettings.json
