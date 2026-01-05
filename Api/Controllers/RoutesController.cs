@@ -1,4 +1,7 @@
+
 using Microsoft.AspNetCore.Mvc;
+using Api.Models;
+using Api.Services;
 
 namespace Api.Controllers
 {
@@ -6,21 +9,34 @@ namespace Api.Controllers
     [Route("routes")]
     public class RoutesController : ControllerBase
     {
-        [HttpGet("transit")]
-        public IActionResult GetTransitRoute([FromQuery] string fromAddress, [FromQuery] string toAddress)
+        private readonly IRoutesService _routesService;
+
+        public RoutesController(IRoutesService routesService)
         {
-            // Placeholder: Replace with actual call to Google API
+            _routesService = routesService;
+        }
+
+        [HttpGet("transit")]
+        public async Task<IActionResult> GetTransitRoute([
+            FromQuery] string fromAddress,
+            [FromQuery] string toAddress,
+            [FromQuery] DateTime? arriveBy,
+            [FromQuery] RouteType routeType = RouteType.Transit)
+        {
             if (string.IsNullOrWhiteSpace(fromAddress) || string.IsNullOrWhiteSpace(toAddress))
             {
                 return BadRequest("Both fromAddress and toAddress are required.");
             }
 
-            // Example response
-            var result = new {
-                from = fromAddress,
-                to = toAddress,
-                route = "Transit route details would go here."
+            var request = new RouteRequest
+            {
+                FromAddress = fromAddress,
+                ToAddress = toAddress,
+                ArriveBy = arriveBy,
+                RouteType = routeType
             };
+
+            var result = await _routesService.GetRoutesAsync(request);
             return Ok(result);
         }
     }
