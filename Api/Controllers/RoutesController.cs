@@ -36,7 +36,7 @@ namespace Api.Controllers
                 RouteType = routeType
             };
 
-            var result = await _routesService.GetRoutesAsync(request);
+            var result = await _routesService.GetRouteOptionsAsync(request);
             return Ok(result);
         }
     }

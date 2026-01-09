@@ -1,0 +1,576 @@
+{
+    "routes": [
+        {
+            "legs": [
+                {
+                    "distanceMeters": 25194,
+                    "duration": "2781s",
+                    "staticDuration": "2781s",
+                    "polyline": {
+                        "encodedPolyline": "_|hmEz{ebOt@?N@FJ@xDfCEl@CB}CLB@`@ADA?E?TyVC_F@oAFMDQbB@h@JhG@PKdXBPHjEDfFF~A@R@OmAmA}FAs@H}@l@kAd@e@xEyCl@q@b@y@Ty@J}@@mBEkCS}A]uAc@iAq@iA{BiC]s@SeACg@B_WDqGE{AGq@]}AiBmLGg@@y@NeBD]Lc@RmA@{@Gy@EWISi@a@wBaGdCwAfF{CdC|G`@M`HcAAvAIpAwBPk@F?EF_@JzAcEb@i]n@}LT{J@wEQ{BWgBa@eC_AqAs@sBaBiAkA_BuBaMwRkDcGaC_EeAoBgCwDg@o@eAcAaAu@uCeBsJ_EiDkB}BaBgQoNaKoHyCoB_@SkDcAcAWka@cHkBc@qBw@kAq@u@k@wA{AgDkEiK}NcEyFaEyEyAuA_Ao@{@g@_Ac@aA]}Cq@iBUwEi@gBKkB?oBB_BNoBXgBb@eBj@oB`AwAz@eBvAqBzBOP}AhCcDpGqCvFkCvDcB~A_CjB_G|CkNnGqAb@mB`@kBRwBJ_EE_YiAiTq@sT{@aCQyAW{Bm@aBy@iAq@mA{@aAw@Q]{@gAcBcBiAu@k@[s@o@cB{@kBu@iCi@mAQcAGiDAiFFsjBf@sCGwBOuB_@gCo@uAi@uHkDmI_EmFeCmDqB{DiByGeDiBw@mBaA{FmCqDmAcEcAaCc@}FuAeDuAgCmBcA{@{@cA}@aCEyCDoMAyN?kCMiBQgAg@mBc@kA[o@eAwAyAyAmD{CqCyBmAq@cBo@iAUiAQuAIgA?kIj@{Gh@gAJeAHyBVeLz@gNjAiGf@cDd@m@PaIpFcA~@u@~AoArEuAlEgCzEoAjBgDvDmApBo@hB_AdEm@tBO\\yAtBqAlAeChBgBz@sBn@sAT_GZsHHyC?uDIoBMwEEeAPm@NgCFmD@?_@\\b@sAiA"
+                    },
+                    "startLocation": {
+                        "latLng": {
+                            "latitude": 33.8017627,
+                            "longitude": -84.4129409
+                        }
+                    },
+                    "endLocation": {
+                        "latLng": {
+                            "latitude": 33.9453897,
+                            "longitude": -84.3569536
+                        }
+                    },
+                    "steps": [
+                        {
+                            "distanceMeters": 30,
+                            "staticDuration": "26s",
+                            "polyline": {
+                                "encodedPolyline": "_|hmEz{ebOt@?"
+                            },
+                            "startLocation": {
+                                "latLng": {
+                                    "latitude": 33.8017627,
+                                    "longitude": -84.4129409
+                                }
+                            },
+                            "endLocation": {
+                                "latLng": {
+                                    "latitude": 33.801491,
+                                    "longitude": -84.412936899999991
+                                }
+                            },
+                            "navigationInstruction": {
+                                "maneuver": "DEPART",
+                                "instructions": "Head south toward Bellemeade Ave NW"
+                            },
+                            "localizedValues": {
+                                "distance": {
+                                    "text": "98 ft"
+                                },
+                                "staticDuration": {
+                                    "text": "1 min"
+                                }
+                            },
+                            "travelMode": "WALK"
+                        },
+                        {
+                            "distanceMeters": 108,
+                            "staticDuration": "89s",
+                            "polyline": {
+                                "encodedPolyline": "izhmEz{ebON@FJ@xD"
+                            },
+                            "startLocation": {
+                                "latLng": {
+                                    "latitude": 33.801491,
+                                    "longitude": -84.412936899999991
+                                }
+                            },
+                            "endLocation": {
+                                "latLng": {
+                                    "latitude": 33.801355799999996,
+                                    "longitude": -84.4139355
+                                }
+                            },
+                            "navigationInstruction": {
+                                "maneuver": "TURN_SLIGHT_RIGHT",
+                                "instructions": "Slight right"
+                            },
+                            "localizedValues": {
+                                "distance": {
+                                    "text": "354 ft"
+                                },
+                                "staticDuration": {
+                                    "text": "1 min"
+                                }
+                            },
+                            "travelMode": "WALK"
+                        },
+                        {
+                            "distanceMeters": 105,
+                            "staticDuration": "105s",
+                            "polyline": {
+                                "encodedPolyline": "oyhmEbbfbOfCEl@C"
+                            },
+                            "startLocation": {
+                                "latLng": {
+                                    "latitude": 33.801355799999996,
+                                    "longitude": -84.4139355
+                                }
+                            },
+                            "endLocation": {
+                                "latLng": {
+                                    "latitude": 33.800452799999995,
+                                    "longitude": -84.413893399999992
+                                }
+                            },
+                            "navigationInstruction": {
+                                "maneuver": "TURN_LEFT",
+                                "instructions": "Turn left toward Bellemeade Ave NW"
+                            },
+                            "localizedValues": {
+                                "distance": {
+                                    "text": "344 ft"
+                                },
+                                "staticDuration": {
+                                    "text": "2 mins"
+                                }
+                            },
+                            "travelMode": "WALK"
+                        },
+                        {
+                            "distanceMeters": 65,
+                            "staticDuration": "55s",
+                            "polyline": {
+                                "encodedPolyline": "yshmExafbOB}C"
+                            },
+                            "startLocation": {
+                                "latLng": {
+                                    "latitude": 33.800452799999995,
+                                    "longitude": -84.413893399999992
+                                }
+                            },
+                            "endLocation": {
+                                "latLng": {
+                                    "latitude": 33.8004325,
+                                    "longitude": -84.413096
+                                }
+                            },
+                            "navigationInstruction": {
+                                "maneuver": "TURN_LEFT",
+                                "instructions": "Turn left onto Bellemeade Ave NW"
+                            },
+                            "localizedValues": {
+                                "distance": {
+                                    "text": "213 ft"
+                                },
+                                "staticDuration": {
+                                    "text": "1 min"
+                                }
+                            },
+                            "travelMode": "WALK"
+                        },
+                        {
+                            "distanceMeters": 7,
+                            "staticDuration": "17s",
+                            "polyline": {
+                                "encodedPolyline": "ushmEz|ebOLB@`@AD"
+                            },
+                            "startLocation": {
+                                "latLng": {
+                                    "latitude": 33.8004325,
+                                    "longitude": -84.413096
+                                }
+                            },
+                            "endLocation": {
+                                "latLng": {
+                                    "latitude": 33.80036,
+                                    "longitude": -84.4133193
+                                }
+                            },
+                            "navigationInstruction": {},
+                            "localizedValues": {
+                                "distance": {
+                                    "text": "23 ft"
+                                },
+                                "staticDuration": {
+                                    "text": "1 min"
+                                }
+                            },
+                            "travelMode": "WALK"
+                        },
+                        {
+                            "distanceMeters": 4483,
+                            "staticDuration": "1066s",
+                            "polyline": {
+                                "encodedPolyline": "ishmEf~ebOE?TyVC_F@oAFMDQbB@h@JhG@PKdXBPHjEDfFF~A@R@OmAmA}FAs@H}@l@kAd@e@xEyCl@q@b@y@Ty@J}@@mBEkCS}A]uAc@iAq@iA{BiC]s@SeACg@B_WDqGE{AGq@]}AiBmLGg@@y@NeBD]Lc@RmA@{@Gy@EWISi@a@wBaGdCwAfF{CdC|G`@M`HcAAvAIpAwBPk@F?E"
+                            },
+                            "startLocation": {
+                                "latLng": {
+                                    "latitude": 33.80037,
+                                    "longitude": -84.41332
+                                }
+                            },
+                            "endLocation": {
+                                "latLng": {
+                                    "latitude": 33.7892801,
+                                    "longitude": -84.3871312
+                                }
+                            },
+                            "navigationInstruction": {
+                                "instructions": "Bus towards Arts Center"
+                            },
+                            "localizedValues": {
+                                "distance": {
+                                    "text": "2.8 mi"
+                                },
+                                "staticDuration": {
+                                    "text": "18 mins"
+                                }
+                            },
+                            "transitDetails": {
+                                "stopDetails": {
+                                    "arrivalStop": {
+                                        "name": "Arts Center Station",
+                                        "location": {
+                                            "latLng": {
+                                                "latitude": 33.7892801,
+                                                "longitude": -84.3871312
+                                            }
+                                        }
+                                    },
+                                    "arrivalTime": "2026-01-09T17:44:34Z",
+                                    "departureStop": {
+                                        "name": "Bellemeade Ave NW @ Buchanan St NW",
+                                        "location": {
+                                            "latLng": {
+                                                "latitude": 33.80037,
+                                                "longitude": -84.41332
+                                            }
+                                        }
+                                    },
+                                    "departureTime": "2026-01-09T17:30:40Z"
+                                },
+                                "localizedValues": {
+                                    "arrivalTime": {
+                                        "time": {
+                                            "text": "12:44 PM"
+                                        },
+                                        "timeZone": "America/New_York"
+                                    },
+                                    "departureTime": {
+                                        "time": {
+                                            "text": "12:30 PM"
+                                        },
+                                        "timeZone": "America/New_York"
+                                    }
+                                },
+                                "headsign": "Arts Center",
+                                "transitLine": {
+                                    "agencies": [
+                                        {
+                                            "name": "MARTA",
+                                            "phoneNumber": "+1 404-848-5000",
+                                            "uri": "http://www.itsmarta.com/"
+                                        }
+                                    ],
+                                    "name": "Defoors Ferry Road",
+                                    "uri": "https://itsmarta.com/37.aspx",
+                                    "color": "#a7a8a7",
+                                    "nameShort": "37",
+                                    "textColor": "#000000",
+                                    "vehicle": {
+                                        "name": {
+                                            "text": "Bus"
+                                        },
+                                        "type": "BUS",
+                                        "iconUri": "//maps.gstatic.com/mapfiles/transit/iw2/6/bus2.png"
+                                    }
+                                },
+                                "stopCount": 16
+                            },
+                            "travelMode": "TRANSIT"
+                        },
+                        {
+                            "distanceMeters": 15,
+                            "staticDuration": "15s",
+                            "polyline": {
+                                "encodedPolyline": "_nfmEpz`bOF_@"
+                            },
+                            "startLocation": {
+                                "latLng": {
+                                    "latitude": 33.789280399999996,
+                                    "longitude": -84.3871272
+                                }
+                            },
+                            "endLocation": {
+                                "latLng": {
+                                    "latitude": 33.7892369,
+                                    "longitude": -84.3869696
+                                }
+                            },
+                            "navigationInstruction": {},
+                            "localizedValues": {
+                                "distance": {
+                                    "text": "49 ft"
+                                },
+                                "staticDuration": {
+                                    "text": "1 min"
+                                }
+                            },
+                            "travelMode": "WALK"
+                        },
+                        {
+                            "distanceMeters": 20301,
+                            "staticDuration": "1140s",
+                            "polyline": {
+                                "encodedPolyline": "wmfmEpy`bOJzAcEb@i]n@}LT{J@wEQ{BWgBa@eC_AqAs@sBaBiAkA_BuBaMwRkDcGaC_EeAoBgCwDg@o@eAcAaAu@uCeBsJ_EiDkB}BaBgQoNaKoHyCoB_@SkDcAcAWka@cHkBc@qBw@kAq@u@k@wA{AgDkEiK}NcEyFaEyEyAuA_Ao@{@g@_Ac@aA]}Cq@iBUwEi@gBKkB?oBB_BNoBXgBb@eBj@oB`AwAz@eBvAqBzBOP}AhCcDpGqCvFkCvDcB~A_CjB_G|CkNnGqAb@mB`@kBRwBJ_EE_YiAiTq@sT{@aCQyAW{Bm@aBy@iAq@mA{@aAw@Q]{@gAcBcBiAu@k@[s@o@cB{@kBu@iCi@mAQcAGiDAiFFsjBf@sCGwBOuB_@gCo@uAi@uHkDmI_EmFeCmDqB{DiByGeDiBw@mBaA{FmCqDmAcEcAaCc@}FuAeDuAgCmBcA{@{@cA}@aCEyCDoMAyN?kCMiBQgAg@mBc@kA[o@eAwAyAyAmD{CqCyBmAq@cBo@iAUiAQuAIgA?kIj@{Gh@gAJeAHyBVeLz@gNjAiGf@cDd@m@PaIpFcA~@u@~AoArEuAlEgCzEoAjBgDvDmApBo@hB_AdEm@tBO\\yAtBqAlAeChBgBz@sBn@sAT_GZsHHyC?uDIoBMwEEeAPm@NgCFmD@?_@"
+                            },
+                            "startLocation": {
+                                "latLng": {
+                                    "latitude": 33.7892369,
+                                    "longitude": -84.3869696
+                                }
+                            },
+                            "endLocation": {
+                                "latLng": {
+                                    "latitude": 33.945117599999996,
+                                    "longitude": -84.35713659999999
+                                }
+                            },
+                            "navigationInstruction": {
+                                "instructions": "Metro rail towards North Springs"
+                            },
+                            "localizedValues": {
+                                "distance": {
+                                    "text": "12.6 mi"
+                                },
+                                "staticDuration": {
+                                    "text": "19 mins"
+                                }
+                            },
+                            "transitDetails": {
+                                "stopDetails": {
+                                    "arrivalStop": {
+                                        "name": "North Springs",
+                                        "location": {
+                                            "latLng": {
+                                                "latitude": 33.945117599999996,
+                                                "longitude": -84.35713659999999
+                                            }
+                                        }
+                                    },
+                                    "arrivalTime": "2026-01-09T18:13:00Z",
+                                    "departureStop": {
+                                        "name": "Arts Center Station",
+                                        "location": {
+                                            "latLng": {
+                                                "latitude": 33.7892369,
+                                                "longitude": -84.3869696
+                                            }
+                                        }
+                                    },
+                                    "departureTime": "2026-01-09T17:54:00Z"
+                                },
+                                "localizedValues": {
+                                    "arrivalTime": {
+                                        "time": {
+                                            "text": "1:13 PM"
+                                        },
+                                        "timeZone": "America/New_York"
+                                    },
+                                    "departureTime": {
+                                        "time": {
+                                            "text": "12:54 PM"
+                                        },
+                                        "timeZone": "America/New_York"
+                                    }
+                                },
+                                "headsign": "North Springs",
+                                "transitLine": {
+                                    "agencies": [
+                                        {
+                                            "name": "MARTA",
+                                            "phoneNumber": "+1 404-848-5000",
+                                            "uri": "http://www.itsmarta.com/"
+                                        }
+                                    ],
+                                    "name": "Red",
+                                    "uri": "https://itsmarta.com/Red-Line.aspx",
+                                    "color": "#ce242b",
+                                    "textColor": "#000000",
+                                    "vehicle": {
+                                        "name": {
+                                            "text": "Metro rail"
+                                        },
+                                        "type": "SUBWAY",
+                                        "iconUri": "//maps.gstatic.com/mapfiles/transit/iw2/6/metro.png",
+                                        "localIconUri": "//maps.gstatic.com/mapfiles/transit/iw2/6/us-atlanta-marta.png"
+                                    }
+                                },
+                                "stopCount": 7
+                            },
+                            "travelMode": "TRANSIT"
+                        },
+                        {
+                            "distanceMeters": 23,
+                            "staticDuration": "43s",
+                            "polyline": {
+                                "encodedPolyline": "_|dnEb_{aO\\b@"
+                            },
+                            "startLocation": {
+                                "latLng": {
+                                    "latitude": 33.945117599999996,
+                                    "longitude": -84.35713659999999
+                                }
+                            },
+                            "endLocation": {
+                                "latLng": {
+                                    "latitude": 33.9449706,
+                                    "longitude": -84.3573155
+                                }
+                            },
+                            "navigationInstruction": {
+                                "instructions": "Take exit North Springs"
+                            },
+                            "localizedValues": {
+                                "distance": {
+                                    "text": "75 ft"
+                                },
+                                "staticDuration": {
+                                    "text": "1 min"
+                                }
+                            },
+                            "travelMode": "WALK"
+                        },
+                        {
+                            "distanceMeters": 57,
+                            "staticDuration": "0s",
+                            "polyline": {
+                                "encodedPolyline": "a{dnEf`{aOsAiA"
+                            },
+                            "startLocation": {
+                                "latLng": {
+                                    "latitude": 33.9449706,
+                                    "longitude": -84.3573155
+                                }
+                            },
+                            "endLocation": {
+                                "latLng": {
+                                    "latitude": 33.9453897,
+                                    "longitude": -84.3569536
+                                }
+                            },
+                            "navigationInstruction": {},
+                            "localizedValues": {
+                                "distance": {
+                                    "text": "187 ft"
+                                },
+                                "staticDuration": {
+                                    "text": "1 min"
+                                }
+                            },
+                            "travelMode": "WALK"
+                        }
+                    ],
+                    "localizedValues": {
+                        "distance": {
+                            "text": "15.7 mi"
+                        },
+                        "duration": {
+                            "text": "46 mins"
+                        },
+                        "staticDuration": {
+                            "text": "46 mins"
+                        }
+                    },
+                    "stepsOverview": {
+                        "multiModalSegments": [
+                            {
+                                "stepStartIndex": 0,
+                                "stepEndIndex": 4,
+                                "navigationInstruction": {
+                                    "instructions": "Walk to Bellemeade Ave NW @ Buchanan St NW"
+                                },
+                                "travelMode": "WALK"
+                            },
+                            {
+                                "stepStartIndex": 5,
+                                "stepEndIndex": 5,
+                                "navigationInstruction": {
+                                    "instructions": "Bus towards Arts Center"
+                                },
+                                "travelMode": "TRANSIT"
+                            },
+                            {
+                                "stepStartIndex": 6,
+                                "stepEndIndex": 6,
+                                "navigationInstruction": {
+                                    "instructions": "Walk to Arts Center Station"
+                                },
+                                "travelMode": "WALK"
+                            },
+                            {
+                                "stepStartIndex": 7,
+                                "stepEndIndex": 7,
+                                "navigationInstruction": {
+                                    "instructions": "Metro rail towards North Springs"
+                                },
+                                "travelMode": "TRANSIT"
+                            },
+                            {
+                                "stepStartIndex": 8,
+                                "stepEndIndex": 9,
+                                "travelMode": "WALK"
+                            }
+                        ]
+                    }
+                }
+            ],
+            "distanceMeters": 25194,
+            "duration": "2875s",
+            "staticDuration": "2875s",
+            "polyline": {
+                "encodedPolyline": "_|hmEz{ebOt@?N@FJ@xDfCEl@CB}CLB@`@ADA?E?TyVC_F@oAFMDQbB@h@JhG@PKdXBPHjEDfFF~A@R@OmAmA}FAs@H}@l@kAd@e@xEyCl@q@b@y@Ty@J}@@mBEkCS}A]uAc@iAq@iA{BiC]s@SeACg@B_WDqGE{AGq@]}AiBmLGg@@y@NeBD]Lc@RmA@{@Gy@EWISi@a@wBaGdCwAfF{CdC|G`@M`HcAAvAIpAwBPk@F?EF_@JzAcEb@i]n@}LT{J@wEQ{BWgBa@eC_AqAs@sBaBiAkA_BuBaMwRkDcGaC_EeAoBgCwDg@o@eAcAaAu@uCeBsJ_EiDkB}BaBgQoNaKoHyCoB_@SkDcAcAWka@cHkBc@qBw@kAq@u@k@wA{AgDkEiK}NcEyFaEyEyAuA_Ao@{@g@_Ac@aA]}Cq@iBUwEi@gBKkB?oBB_BNoBXgBb@eBj@oB`AwAz@eBvAqBzBOP}AhCcDpGqCvFkCvDcB~A_CjB_G|CkNnGqAb@mB`@kBRwBJ_EE_YiAiTq@sT{@aCQyAW{Bm@aBy@iAq@mA{@aAw@Q]{@gAcBcBiAu@k@[s@o@cB{@kBu@iCi@mAQcAGiDAiFFsjBf@sCGwBOuB_@gCo@uAi@uHkDmI_EmFeCmDqB{DiByGeDiBw@mBaA{FmCqDmAcEcAaCc@}FuAeDuAgCmBcA{@{@cA}@aCEyCDoMAyN?kCMiBQgAg@mBc@kA[o@eAwAyAyAmD{CqCyBmAq@cBo@iAUiAQuAIgA?kIj@{Gh@gAJeAHyBVeLz@gNjAiGf@cDd@m@PaIpFcA~@u@~AoArEuAlEgCzEoAjBgDvDmApBo@hB_AdEm@tBO\\yAtBqAlAeChBgBz@sBn@sAT_GZsHHyC?uDIoBMwEEeAPm@NgCFmD@?_@\\b@sAiA"
+            },
+            "viewport": {
+                "low": {
+                    "latitude": 33.788402399999995,
+                    "longitude": -84.4139355
+                },
+                "high": {
+                    "latitude": 33.9453897,
+                    "longitude": -84.3435707
+                }
+            },
+            "travelAdvisory": {
+                "transitFare": {
+                    "currencyCode": "USD",
+                    "units": "2",
+                    "nanos": 500000000
+                }
+            },
+            "localizedValues": {
+                "distance": {
+                    "text": "15.7 mi"
+                },
+                "duration": {
+                    "text": "48 mins"
+                },
+                "staticDuration": {
+                    "text": "48 mins"
+                },
+                "transitFare": {
+                    "text": "$2.50"
+                }
+            },
+            "routeLabels": [
+                "DEFAULT_ROUTE"
+            ]
+        }
+    ],
+    "geocodingResults": {
+        "origin": {
+            "geocoderStatus": {},
+            "type": [
+                "establishment",
+                "food",
+                "grocery_or_supermarket",
+                "point_of_interest",
+                "store"
+            ],
+            "partialMatch": true,
+            "placeId": "ChIJr8Y2NLAF9YgRsb6qJmpvwxk"
+        },
+        "destination": {
+            "geocoderStatus": {},
+            "type": [
+                "establishment",
+                "point_of_interest",
+                "subway_station",
+                "transit_station"
+            ],
+            "placeId": "ChIJ27hDMAYM9YgRAGj-HiXyrC4"
+        }
+    }
+}
