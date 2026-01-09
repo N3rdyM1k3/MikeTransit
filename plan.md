@@ -1,19 +1,21 @@
 # Project Plan: MikeTransit
 
 ## Objective
-- Get transit directions from one address to another using Google APIs
+- Get transit directions from one address to another using Google Routes API
+    - Switch from Directions API to Routes API
+    - Update API call to use POST request to https://routes.googleapis.com/directions/v2:computeRoutes
+    - Review and update response object mapping as needed
+    - Consider internal and external models (Google Model vs Mine)
+
 - Next: Get bike directions from one route to another
+- Review Nearby API, get bikeable transit stops from location. 
 
 ## Tasks
 
-### Transit Directions (Google API)
-- Research Google Maps Directions API for transit mode
-- Register and obtain Google API key
-- Design a simple API controller to handle transit direction requests
-- Define interface for HTTP GET call to Google Directions API (transit)
-- Implement API controller method for transit directions
-- Parse and return relevant transit route data
-- Test API with sample addresses
+### Transit Directions (Google Routes API)
+- Refactor service to use Google Routes API (POST request, JSON body)
+- Update endpoint and authentication as needed
+- Update response mapping to match new API structure
 
 ### Bike Directions (Next Step)
 - Research Google Maps Directions API for bike mode

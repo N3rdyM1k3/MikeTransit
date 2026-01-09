@@ -25,21 +25,33 @@ namespace Api.Services
             {
                 throw new InvalidOperationException("GoogleApiKey is missing from configuration.");
             }
-            var json = await GetGoogleDirectionsJson(request, apiKey);
-            var result = JsonConvert.DeserializeObject<RouteResult>(json);
-            return result ?? new RouteResult();
+            var json = await GetGoogleRoutesJson(request, apiKey);
+            // Deserialize to internal model and return as object
+            var apiResponse = JsonConvert.DeserializeObject<Api.Services.Google.Models.RoutesApiResponse>(json);
+            return new RouteResult { RawJson = apiResponse };
         }
 
-        private async Task<string> GetGoogleDirectionsJson(RouteRequest request, string apiKey)
+        private async Task<string> GetGoogleRoutesJson(RouteRequest request, string apiKey)
         {
-            var url = $"https://maps.googleapis.com/maps/api/directions/json?origin={Uri.EscapeDataString(request.FromAddress)}&destination={Uri.EscapeDataString(request.ToAddress)}&mode=transit&key={apiKey}";
-            if (request.ArriveBy.HasValue)
+            var url = "https://routes.googleapis.com/directions/v2:computeRoutes";
+            var body = new
             {
-                var unixTime = ((DateTimeOffset)request.ArriveBy.Value).ToUnixTimeSeconds();
-                url += $"&arrival_time={unixTime}";
-            }
+                origin = new { address = request.FromAddress },
+                destination = new { address = request.ToAddress },
+                travelMode = "TRANSIT",
+                // Optionally add arrivalTime if provided
+                arrivalTime = request.ArriveBy.HasValue ? request.ArriveBy.Value.ToUniversalTime().ToString("yyyy-MM-ddTHH:mm:ssZ") : null
+            };
+            var jsonBody = JsonConvert.SerializeObject(body, new JsonSerializerSettings { NullValueHandling = NullValueHandling.Ignore });
             using var client = new HttpClient();
-            var response = await client.GetAsync(url);
+            var content = new StringContent(jsonBody, System.Text.Encoding.UTF8, "application/json");
+            var requestMessage = new HttpRequestMessage(HttpMethod.Post, url)
+            {
+                Content = content
+            };
+            requestMessage.Headers.Add("X-Goog-Api-Key", apiKey);
+            requestMessage.Headers.Add("X-Goog-FieldMask", "routes.legs.steps.travelMode,routes.legs.steps.transitDetails");
+            var response = await client.SendAsync(requestMessage);
             response.EnsureSuccessStatusCode();
             return await response.Content.ReadAsStringAsync();
         }
