@@ -21,8 +21,8 @@ namespace Api.Services.Google.Models
         public List<RoutesApiStep> Steps { get; set; } = new();
         [JsonProperty("distanceMeters")]
         public int DistanceMeters { get; set; }
-        [JsonProperty("duration")]
-        public string Duration { get; set; } = string.Empty;
+        [JsonProperty("staticDuration")]
+        public string StaticDuration { get; set; } = string.Empty;
         [JsonProperty("startLocation")]
         public RoutesApiLocation? StartLocation { get; set; }
         [JsonProperty("endLocation")]
@@ -37,8 +37,8 @@ namespace Api.Services.Google.Models
         public RoutesApiTransitDetails? TransitDetails { get; set; }
         [JsonProperty("distanceMeters")]
         public int DistanceMeters { get; set; }
-        [JsonProperty("duration")]
-        public string Duration { get; set; } = string.Empty;
+        [JsonProperty("StaticDuration")]
+        public string StaticDuration { get; set; } = string.Empty;
         [JsonProperty("startLocation")]
         public RoutesApiLocation? StartLocation { get; set; }
         [JsonProperty("endLocation")]

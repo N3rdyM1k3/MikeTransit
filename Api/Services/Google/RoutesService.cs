@@ -39,7 +39,7 @@ namespace Api.Services.Google
                 Content = content
             };
             requestMessage.Headers.Add("X-Goog-Api-Key", apiKey);
-            requestMessage.Headers.Add("X-Goog-FieldMask", "routes.legs.steps.travelMode,routes.legs.steps.transitDetails,routes.legs.steps.duration");
+            requestMessage.Headers.Add("X-Goog-FieldMask", "routes.legs.steps.travelMode,routes.legs.steps.transitDetails,routes.legs.steps.staticDuration");
             var response = await client.SendAsync(requestMessage);
             response.EnsureSuccessStatusCode();
             var json = await response.Content.ReadAsStringAsync();

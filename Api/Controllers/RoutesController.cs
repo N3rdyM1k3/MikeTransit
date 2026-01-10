@@ -9,9 +9,9 @@ namespace Api.Controllers
     [Route("routes")]
     public class RoutesController : ControllerBase
     {
-        private readonly IRoutesService _routesService;
+        private readonly IRouteOptionsService _routesService;
 
-        public RoutesController(IRoutesService routesService)
+        public RoutesController(IRouteOptionsService routesService)
         {
             _routesService = routesService;
         }

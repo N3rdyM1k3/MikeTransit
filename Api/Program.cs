@@ -5,7 +5,7 @@ var builder = WebApplication.CreateBuilder(args);
 // Add services to the container.
 // Learn more about configuring Swagger/OpenAPI at https://aka.ms/aspnetcore/swashbuckle
 builder.Services.AddControllers();
-builder.Services.AddScoped<Api.Services.IRoutesService, Api.Services.RoutesService>();
+builder.Services.AddScoped<Api.Services.IRouteOptionsService, Api.Services.RouteOptionsService>();
 builder.Services.AddEndpointsApiExplorer();
 builder.Services.AddSwaggerGen();
 
